@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FLAME & FORK | Taste the Extraordinary (Concept Demo by WebCraft AI)</title>
+  <meta name="description" content="FLAME & FORK is a fictional premium restaurant website, designed as a portfolio concept by WebCraft AI. 3D hero, interactive menu and WhatsApp ordering demo.">
+  <meta name="theme-color" content="#100c0a">
+
+  <!-- Social sharing. After deploying, change og:image to the full URL, e.g. https://your-site.netlify.app/assets/og-image.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FLAME & FORK | Taste the Extraordinary">
+  <meta property="og:description" content="A premium 3D restaurant website concept by WebCraft AI.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FLAME & FORK | Taste the Extraordinary">
+  <meta name="twitter:description" content="A premium 3D restaurant website concept by WebCraft AI.">
+  <meta name="twitter:image" content="assets/og-image.jpg">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://images.unsplash.com">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#home" aria-label="FLAME & FORK home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f26b1d" d="M17 1c2 6 10 10 10 19a11 11 0 0 1-22 0C5 14 9 10 11 7c0 4 2 6 4 7C14 9 14 5 17 1z"/><path fill="#100c0a" d="M11.6 14.5h1.5v5h2.1v-5h1.6v5h2.1v-5h1.5v6c0 1.6-1 2.6-2.3 3v4.7h-4.2v-4.7c-1.300-.4-2.300-1.400-2.300-3z"/></svg>
+      <span>FLAME <i>&amp;</i> FORK</span>
+    </a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#specials">Specials</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="cart-btn" type="button" data-open-cart aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5 8h14l-1.200 12.500H6.200zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-label">Your order</span>
+        <span class="count" data-cart-count>0</span>
+      </button>
+      <button class="burger-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <h1>Taste the Extraordinary.</h1>
+        <p class="lead">Fresh ingredients. Bold flavours. Unforgettable moments.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#menu">Explore Our Menu</a>
+          <button class="btn btn-ghost" type="button" data-open-cart>Order Now</button>
+        </div>
+        <p class="demo-note">A fictional restaurant, designed as a portfolio concept by WebCraft AI.</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="stage" id="burger-stage" role="img" aria-label="A burger floating in the air, surrounded by tomato, lettuce, cheese, onion rings and sesame seeds">
+          <div class="fallback" aria-hidden="true">
+            <div class="fb-scene">
+              <img class="fb-burger" data-src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=75" alt="">
+              <span class="fb-bit fb-tomato"></span>
+              <span class="fb-bit fb-leaf"></span>
+              <span class="fb-bit fb-cheese"></span>
+              <span class="fb-bit fb-onion"></span>
+            </div>
+          </div>
+        </div>
+        <div class="badge badge-fresh"><strong>100% Fresh</strong><span>Sourced every morning</span></div>
+        <div class="badge badge-chef"><strong>Chef's Special</strong><span>Smoked over open flame</span></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-media reveal">
+        <img class="about-main" loading="lazy" width="800" height="1000" src="https://images.unsplash.com/photo-1766832255363-c9f060ade8b0?auto=format&fit=crop&w=800&h=1000&q=72" alt="Dining tables set in a warmly lit restaurant">
+        <img class="about-inset" loading="lazy" width="520" height="520" src="https://images.unsplash.com/photo-1627947063935-55577ec3c2e1?auto=format&fit=crop&w=520&h=520&q=72" alt="A cook working over a grill with open flame">
+      </div>
+      <div class="about-copy reveal">
+        <h2>More Than Just Great Food</h2>
+        <p class="big">FLAME &amp; FORK began with one stubborn idea: a burger deserves the same care as a tasting menu.</p>
+        <p>Our kitchen is built around a charcoal grill. We bake our buns before lunch, grind in small batches and finish almost everything over live fire, so what reaches your table tastes of smoke, butter and good timing.</p>
+        <ul class="values">
+          <li><h3>Fresh ingredients</h3><p>Produce arrives every morning from growers within a few hours of the city.</p></li>
+          <li><h3>Skilled chefs</h3><p>A small brigade with years on the grill, the wood oven and the pastry bench.</p></li>
+          <li><h3>Quality and taste</h3><p>Every sauce is made in-house, and nothing leaves the pass until the chef has tasted it.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="head reveal">
+        <h2>From the fire to your table</h2>
+        <p>Sample menu and sample prices in INR. Add anything you like to try the ordering demo.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter the menu by category"></div>
+      <div class="menu-grid" id="menu-grid"></div>
+      <noscript><p>Please turn on JavaScript to see the interactive menu.</p></noscript>
+    </section>
+
+    <section class="section specials" id="specials">
+      <div class="head reveal">
+        <h2>This season's specials</h2>
+        <p>All offers on this page are demo content and can't be redeemed.</p>
+      </div>
+      <div class="offer-grid" id="offer-grid"></div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="head reveal">
+        <h2>A night at Flame &amp; Fork</h2>
+        <p>Stock photography, used to illustrate the concept.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="g-a"><img loading="lazy" src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=72" alt="Cheeseburger on a dark wooden surface"><figcaption>Burgers off the grill</figcaption></figure>
+        <figure class="g-b"><img loading="lazy" src="https://images.unsplash.com/photo-1636405188904-bc706f07aa37?auto=format&fit=crop&w=800&q=72" alt="Restaurant with wooden tables and chairs"><figcaption>The dining room</figcaption></figure>
+        <figure class="g-c"><img loading="lazy" src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=72" alt="Pizza on a cutting board"><figcaption>Wood-oven pizza</figcaption></figure>
+        <figure class="g-d"><img loading="lazy" src="https://images.unsplash.com/flagged/photo-1561350117-501b4661f8d4?auto=format&fit=crop&w=800&q=72" alt="Chef cooking with a flaming pan"><figcaption>Our chefs at work</figcaption></figure>
+        <figure class="g-e"><img loading="lazy" src="https://images.unsplash.com/photo-1768260732302-12822bd6427b?auto=format&fit=crop&w=800&q=72" alt="Slice of chocolate cake with cream and a cherry"><figcaption>Something sweet</figcaption></figure>
+        <figure class="g-f"><img loading="lazy" src="https://images.unsplash.com/photo-1652195960911-c9f55224bd89?auto=format&fit=crop&w=1000&q=72" alt="Large dining room with tables and chairs"><figcaption>Room for the whole table</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <div class="head reveal">
+        <h2 id="reviews-title">What a great evening sounds like</h2>
+        <p>These are sample testimonials written for this demo. They are not from real customers.</p>
+      </div>
+      <div class="review-grid">
+        <blockquote class="reveal"><p>We came for one burger and stayed for three courses. The smoked onions alone are worth the drive.</p><footer><strong>Aarav M.</strong><span>Sample testimonial</span></footer></blockquote>
+        <blockquote class="reveal"><p>Brought my parents for their anniversary. The team remembered, dimmed the lights and sent out dessert with a candle.</p><footer><strong>Priya S.</strong><span>Sample testimonial</span></footer></blockquote>
+        <blockquote class="reveal"><p>The paneer burger ended a long argument in our house about whether vegetarians get the good stuff. We do.</p><footer><strong>Kabir R.</strong><span>Sample testimonial</span></footer></blockquote>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-info reveal">
+        <h2>Come hungry</h2>
+        <dl>
+          <dt>Address</dt><dd data-config="address"></dd>
+          <dt>Phone</dt><dd data-config="phone"></dd>
+          <dt>Opening hours</dt><dd data-config="hours"></dd>
+        </dl>
+        <div class="map">
+          <svg viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#3a2b22" stroke-width="2" fill="none"><path d="M0 40h400M0 118h400M70 0v160M190 0v160M318 0v160M0 160L260 0"/></g><circle cx="190" cy="78" r="26" fill="#f26b1d" opacity=".16"/><path d="M190 96s-20-22-20-36a20 20 0 0 1 40 0c0 14-20 36-20 36z" fill="#f26b1d"/><circle cx="190" cy="60" r="7" fill="#100c0a"/></svg>
+          <a class="btn btn-ghost" id="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps">Open in Google Maps</a>
+        </div>
+        <button class="btn btn-wa" type="button" id="contact-wa">Chat on WhatsApp</button>
+      </div>
+
+      <form class="form reveal" id="contact-form" novalidate>
+        <h3>Send us a note</h3>
+        <p class="form-flag">Demo form. It isn't connected to a server, so messages are not delivered.</p>
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Test the form</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#home"><span>FLAME <i>&amp;</i> FORK</span></a>
+        <p>Taste the Extraordinary.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="#about">About</a><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <p data-config="address"></p>
+        <p data-config="phone"></p>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <a href="#" data-social="instagram">Instagram</a><a href="#" data-social="facebook">Facebook</a><a href="#" data-social="x">X</a>
+      </div>
+    </div>
+    <p class="legal">© <span id="year">2026</span> FLAME &amp; FORK. A fictional restaurant and concept demo by WebCraft AI. Not a real business or client website.</p>
+  </footer>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" inert>
+    <div class="drawer-head">
+      <h2 id="drawer-title">Your order</h2>
+      <button class="icon-btn" type="button" id="close-cart" aria-label="Close order">✕</button>
+    </div>
+    <div class="drawer-empty" id="cart-empty">
+      <p>Your order is empty. Add a dish from the menu and it will appear here.</p>
+      <button class="btn btn-primary" type="button" id="browse-menu">Browse the menu</button>
+    </div>
+    <ul class="cart-list" id="cart-list"></ul>
+    <div class="drawer-foot" id="cart-foot">
+      <h3>Order summary</h3>
+      <div class="sum"><span data-summary-items></span></div>
+      <div class="sum total"><span>Subtotal</span><strong data-subtotal></strong></div>
+      <p class="fine">Demo only. No payment is taken. Taxes and delivery are not included.</p>
+      <button class="btn btn-wa" type="button" id="order-wa">Order on WhatsApp</button>
+      <p class="order-status" id="order-status" role="status"></p>
+      <button class="btn-text" type="button" id="clear-cart">Clear order</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="vendor/three.min.js"></script>
+  <script src="js/burger3d.js"></script>
+</body>
+</html>
